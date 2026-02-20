@@ -1,5 +1,8 @@
 ## Risk Table
 
+This table identifies and prioritizes key risks associated with the development of the Magen Dvorim Adom system and defines mitigation plans to reduce their potential impact.
+
+
 | # | Name | Description / Impact | Owner | Prob (%) | Impact (L, M, H, VH) | Risk Code | Mitigation Plan / Contingency Plan | Status |
 |---|------|----------------------|-------|----------|----------------------|-----------|------------------------------------|--------|
 | 1 | User data breach | Exposure of sensitive user information or hive locations, causing privacy and security issues | Development Team | 25% | VH | 1 | Implement role-based access control, secure authentication, and restrict access to sensitive data | Open |
@@ -19,4 +22,3 @@
 
 Risk statuses will be updated accordingly (Open, Mitigated, Monitoring, Occurred).
 
-This risk assessment focuses on risks identified during system development and initial deployment and is reviewed periodically throughout the project lifecycle.
