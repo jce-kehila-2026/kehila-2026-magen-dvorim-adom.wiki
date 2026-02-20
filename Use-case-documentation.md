@@ -262,13 +262,7 @@ The system may retry according to policy.
 
 The use case ends.
 
-### 
-![Magen Dvorim Adom Final use case diagram](https://github.com/user-attachments/assets/21359315-6a6d-4930-b580-f64595dfc3f7)
-![Magen Dvorim Adom Final use case diagram](https://github.com/user-attachments/assets/21359315-6a6d-4930-b580-f64595dfc3f7)
-![Magen Dvorim Adom Final use case diagram](https://github.com/user-attachments/assets/a009d7ea-cac4-40b1-834d-5a409f442d60)
-![Magen Dvorim Adom Final use case diagram](https://github.com/user-attachments/assets/a009d7ea-cac4-40b1-834d-5a409f442d60)
-![Screenshot_15-2-2026_0311_](https://github.com/user-attachments/assets/66b08225-0e34-48c1-b032-48f49ed30827)
-![Screenshot_15-2-2026_0311_](https://github.com/user-attachments/assets/66b08225-0e34-48c1-b032-48f49ed30827)
+
 ### Post Conditions:
 
 The relevant user is notified (if enabled).
