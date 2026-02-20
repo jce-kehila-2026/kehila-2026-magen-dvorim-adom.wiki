@@ -116,11 +116,11 @@ Coordinator
     4. The coordinator filters cases by status or location.
     5. The use case ends successfully.
 ## Alternate Flow:
-### A1 – No Active Cases
+#  A1 – No Active Cases
       • The system displays a message: “No active cases.”
       • The use case ends.
 ## Exception Flow:
-### E1 – Data Load Failure
+# E1 – Data Load Failure
       • The system displays an error message.
       • The use case ends.
 ## Post Conditions:
@@ -145,11 +145,11 @@ System
   4. The system logs the notification.
   5. The use case ends successfully.
 ## Alternate Flow:
-### A1 – Notifications Disabled
+# A1 – Notifications Disabled
     • The system logs the event without sending notification.
     • The use case ends.
 ## Exception Flow:
-### E1 – Notification Sending Failure
+# E1 – Notification Sending Failure
     • The system logs the failure.
     • The system may retry according to policy.
     • The use case ends.
