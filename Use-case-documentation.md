@@ -268,3 +268,4 @@ The use case ends.
 The relevant user is notified (if enabled).
 
 Notification activity is recorded in the system.
+![Magen Dvorim Adom Final use case diagram](https://github.com/user-attachments/assets/e4205fab-6441-4743-ba78-ed0d498ff022)
