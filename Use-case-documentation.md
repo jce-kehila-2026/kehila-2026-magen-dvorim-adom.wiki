@@ -9,8 +9,8 @@ Requester
    •The requester has access to the system.
    •The system is operational.
 ### Basic Flow:
-    1.The requester navigates to the “Submit Request” page.
-    2.The system displays a rescue request form.
+    - The requester navigates to the “Submit Request” page.
+    - The system displays a rescue request form.
     3.The requester enters required details (location, description, contact information).
     4.The requester submits the form.
     5.The system validates the input.
