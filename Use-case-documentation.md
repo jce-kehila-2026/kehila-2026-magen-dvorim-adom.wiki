@@ -1,4 +1,4 @@
-###  Use Case 1: Submit Bee Rescue Request# Submit Bee Rescue Request
+# Use Case 1: Submit Bee Rescue Request# Submit Bee Rescue Request
 ## Use Case Name:
 •Submit Bee Rescue Request
 
@@ -19,24 +19,24 @@ Requester
     7.The system displays a confirmation message.
     8.The use case ends successfully.
 ## Alternate Flow:
-# A1 – Missing Required Fields:
+### A1 – Missing Required Fields:
        • The system highlights missing fields and prompts the requester to complete them.
        • Use case resumes at Basic Flow step 3.
 ## Exception Flow:
-# E1 – System Save Failure
+###E1 – System Save Failure
        • The system displays an error message.
        • The use case ends.
 ## Post Conditions:
        • A new rescue case is created and stored in the system.
        • The case becomes visible to the coordinator.
 
- ### Use Case 2: Assign Volunteer to Case
+ # Use Case 2: Assign Volunteer to Case
 ## Use Case Name:
 •Assign Volunteer to Case
 
 ## Brief Description:
 The coordinator assigns an available volunteer to a bee rescue case.
-Actors:
+## Actors:
 Coordinator
 ## Preconditions:
        • The coordinator is logged in.
@@ -52,12 +52,12 @@ Coordinator
     7.The system sends a notification to the volunteer.
     8.The use case ends successfully.
 ## Alternate Flow:
-A1 – Selected Volunteer Unavailable
+###A1 – Selected Volunteer Unavailable
      • The system displays a warning.
      • The system shows alternative available volunteers.
      • Use case resumes at Basic Flow step 5.
 ## Exception Flow:
-E1 – Assignment Save Failure
+###E1 – Assignment Save Failure
      • The system displays an error message.
      • The use case ends.
 ## Post Conditions:
@@ -66,9 +66,10 @@ E1 – Assignment Save Failure
      • The volunteer receives notification.
 
 
- ### Use Case 3: Update Case Status
+#Use Case 3: Update Case Status
 ## Use Case Name:
 • Update Case Status
+
 ##  Brief Description:
 The volunteer updates the rescue case status during or after handling the case.
 ## Actors:
@@ -86,19 +87,19 @@ Volunteer
     7.The system notifies the coordinator.
     8.The use case ends successfully.
 ## Alternate Flow:
-A1 – No Status Change
+###A1 – No Status Change
       • The volunteer cancels the update.
       • The use case ends.
 ## Exception Flow:
-E1 – Save Failure
+###E1 – Save Failure
       • The system displays an error message.
       • The use case ends.
 ## Post Conditions:
       • The case status is updated in the system.
       • The coordinator is informed.
 
-### Use Case 4: Track Case Progress
-### Use Case Name:
+#Use Case 4: Track Case Progress
+## Use Case Name:
 •Track Case Progress
 
 ## Brief Description:
@@ -115,18 +116,18 @@ Coordinator
     4. The coordinator filters cases by status or location.
     5. The use case ends successfully.
 ## Alternate Flow:
-# A1 – No Active Cases
+### A1 – No Active Cases
       • The system displays a message: “No active cases.”
       • The use case ends.
 ## Exception Flow:
-# E1 – Data Load Failure
+### E1 – Data Load Failure
       • The system displays an error message.
       • The use case ends.
 ## Post Conditions:
 The coordinator has an updated overview of case progress.
 
-### Use Case 5: Send Notification (Triggered Use Case)
-### Use Case Name:
+# Use Case 5: Send Notification (Triggered Use Case)
+## Use Case Name:
 • Send Notification
 
 ## Brief Description:
@@ -144,11 +145,11 @@ System
   4. The system logs the notification.
   5. The use case ends successfully.
 ## Alternate Flow:
-# A1 – Notifications Disabled
+### A1 – Notifications Disabled
     • The system logs the event without sending notification.
     • The use case ends.
 ## Exception Flow:
-# E1 – Notification Sending Failure
+### E1 – Notification Sending Failure
     • The system logs the failure.
     • The system may retry according to policy.
     • The use case ends.
