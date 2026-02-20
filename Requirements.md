@@ -1,5 +1,3 @@
-# Requirements
-
 ## Functional Requirements
 
 1. The system shall allow requesters to submit new bee rescue requests, including location, description, and urgency level.
