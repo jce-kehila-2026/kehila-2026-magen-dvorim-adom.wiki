@@ -1,39 +1,39 @@
-USE CASE 1: SUBMIT BEE RESCUE REQUEST
+###USE CASE 1: SUBMIT BEE RESCUE REQUEST
 
 Use Case Name:
 Submit Bee Rescue Request
 
-Brief Description:
+### Brief Description:
 A requester submits a new bee rescue case including location, description, and contact details through the system.
 
-Actors:
+### Actors:
 Requester
 
-Preconditions:
+### Preconditions:
 
 The requester has access to the system.
 
 The system is operational.
 
-Basic Flow:
+### Basic Flow:
 
-The requester navigates to the “Submit Request” page.
+- The requester navigates to the “Submit Request” page.
 
-The system displays a rescue request form.
+- The system displays a rescue request form.
 
-The requester enters required details (location, description, contact information).
+- The requester enters required details (location, description, contact information).
 
-The requester submits the form.
+- The requester submits the form.
 
-The system validates the input.
+- The system validates the input.
 
-The system stores the request in the database.
+- The system stores the request in the database.
 
-The system displays a confirmation message.
+- The system displays a confirmation message.
 
-The use case ends successfully.
+- The use case ends successfully.
 
-Alternate Flow – A1 Missing Required Fields:
+### Alternate Flow – A1 Missing Required Fields:
 
 The system highlights missing fields and prompts the requester to complete them.
 
