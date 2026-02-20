@@ -1,4 +1,4 @@
-## Use Case 1: Submit Bee Rescue Request# Submit Bee Rescue Request
+ ## Use Case 1: Submit Bee Rescue Request# Submit Bee Rescue Request
  Use Case Name:
 • Submit Bee Rescue Request
 
