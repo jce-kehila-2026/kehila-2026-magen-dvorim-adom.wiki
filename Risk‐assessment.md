@@ -1,6 +1,5 @@
 ## Risk Table
 
-
 | # | Name | Description / Impact | Owner | Prob (%) | Impact (L, M, H, VH) | Risk Code | Mitigation Plan / Contingency Plan | Status |
 |---|------|----------------------|-------|----------|----------------------|-----------|------------------------------------|--------|
 | 1 | User data breach | Exposure of sensitive user information or hive locations, causing privacy and security issues | Development Team | 25% | VH | 1 | Implement role-based access control, secure authentication, and restrict access to sensitive data | Open |
@@ -11,7 +10,6 @@
 | 6 | Project delay | Delays in development reduce system quality or completeness | Development Team | 30% | M | 3 | Define clear task allocation, set milestones, and track progress regularly | Open |
 | 7 | Mobile compatibility issues | System does not function properly on mobile devices | Development Team | 40% | H | 2 | Implement responsive design and test on common mobile devices | Open |
 | 8 | Data loss | Loss of reports or historical data due to software errors or misconfiguration | Development Team | 15% | H | 4 | Perform frequent database backups and validate data persistence | Open |
-
 
 ## Monitoring & Review
 
