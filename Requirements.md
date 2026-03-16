@@ -1,25 +1,30 @@
 ## Functional Requirements
 
-1. The system shall allow requesters to submit new bee rescue requests, including location, description, and urgency level.
+1. The system shall be implemented as a web-based application accessible through standard web browsers on desktop and mobile devices.
 
-2. The system shall allow coordinators to review, organize, and manage all incoming cases efficiently.
+2. The system shall allow requesters to submit new bee rescue requests, including location, description.
 
-3. The system shall allow coordinators to assign volunteers to specific rescue cases based on availability and skill.
+3. The system shall allow coordinators to view and manage all incoming rescue requests issued to them.
 
-4. The system shall allow volunteers to view their assigned cases, update the case status, and report completion.
+4. The system shall allow coordinators to assign volunteers to specific rescue cases.
 
-5. The system shall automatically notify volunteers and coordinators when a case is assigned, updated, or completed.
+5. The system shall allow volunteers to view the rescue cases assigned to them.
 
+6. The system shall allow volunteers to update the status of a rescue case (e.g., in progress, completed).
+
+7. The system shall notify coordinators and volunteers when a case is assigned or its status changes.
 
 
 ## Non-Functional Requirements
 
-1. The system shall respond to user actions within 2 seconds for up to 50 concurrent users under normal load.
+1. The system shall respond to user actions within 3 seconds under normal operating conditions.
 
-2. The system shall maintain at least 99% uptime per month and operate continuously 24/7 to support emergency rescue cases.
+2. The system shall support at least 30 concurrent users without noticeable performance degradation.
 
-3. A new user shall be able to submit a complete rescue request within 3 minutes without prior training, including location, description, and urgency level.
+3. A new user shall be able to submit a rescue request within 5 minutes without prior training.
 
-4. The system shall enforce role-based authentication and log all access to sensitive case data.
+4. The system shall enforce role-based authentication to ensure that only authorized users can access coordinator and volunteer functions.
 
-5. The system shall support at least 50 simultaneous users and scale to 300 users without performance degradation.
+5. The system shall log important system actions such as request creation, assignment, and status updates.
+
+6. The system interface shall be responsive and usable on both desktop and mobile devices.
