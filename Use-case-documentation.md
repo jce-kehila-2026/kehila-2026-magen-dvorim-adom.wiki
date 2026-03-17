@@ -195,6 +195,5 @@ Coordinator
 ### Post Conditions:
 • The coordinator views the full history of the case.
 
-
-
-[final uml.pdf](https://github.com/user-attachments/files/26064198/final.uml.pdf)
+Here is the UML:
+[Final_UML.pdf](https://github.com/user-attachments/files/26064340/Final_UML.pdf)
