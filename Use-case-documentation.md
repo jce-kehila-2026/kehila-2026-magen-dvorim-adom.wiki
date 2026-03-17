@@ -5,7 +5,7 @@
  Submit case request
 
 ### Brief Description: 
-A requester submits a new bee rescue case including location, description, and contact details through the system.
+A requester submits a new bee rescue case including location, description, and contact details.
 
 ### Actors:
  Requester
@@ -21,26 +21,30 @@ A requester submits a new bee rescue case including location, description, and c
 4. The requester submits the form.
 5. The system validates the input.
 6. The system stores the request in the database.
-7. The system displays a confirmation message: "Your rescue request has been submitted successfully. You will be contacted shortly."
+7. The system displays a confirmation message: "Your rescue request has been submitted successfully."
 8. The use case ends successfully.
+
 
 ### Alternate Flow:
 None.
 
 ### Exception Flows:
-- E1 – Missing Required Fields
-Triggered when the requester submits the form with one or more required fields empty.
-1. The system highlights the missing fields in red.
-2. The system displays the message: "Please fill in all required fields before submitting."
-3. The use case ends.
+**E1 – Missing Required Fields**
+- Triggered when the requester submits the form with one or more required fields empty.
+- The system highlights the missing fields in red.
+- The system displays the message: "Please fill in all required fields before submitting."
+- The use case ends.
 
-- E2 – System Save Failure
-Triggered when the system cannot save the submitted request to the database.
-1. The system displays the message: "An error occurred while saving your request. Please try again later."
-2. The use case ends.
-Post Conditions:
+**E2 – System Save Failure**
+- Triggered when the system cannot save the submitted request to the database.
+- The system displays the message: "An error occurred while saving your request. Please try again later."
+- The use case ends.
+
+### Post Conditions:
 - A new rescue case is created and stored in the system.
 - The case becomes visible to the coordinator.
+
+
 
 ### USE CASE 2: Assign Volunteer to Case
 ### Use Case Name:
@@ -71,131 +75,125 @@ Coordinator
 None.
 
 ### Exception Flows:
-- E1 – No Available Volunteers
-Triggered when all volunteers are currently assigned or unavailable.
-1. The system displays the message: "No volunteers are currently available. Please try again later or contact volunteers directly."
-2. The use case ends.
+**E1 – No Available Volunteers**
+- Triggered when all volunteers are currently assigned or unavailable.
+- The system displays the message: "No volunteers are currently available. Please try again later or contact volunteers directly."
+- The use case ends.
 
-- E2 – Assignment Save Failure
-Triggered when the system fails to save the volunteer assignment.
-1. The system displays the message: "An error occurred while assigning the volunteer. Please try again."
-2. The use case ends.
-Post Conditions:
+**E2 – Assignment Save Failure**
+- Triggered when the system fails to save the volunteer assignment.
+- The system displays the message: "An error occurred while assigning the volunteer. Please try again."
+- The use case ends.
+
+### Post Conditions:
 - The case is assigned to a volunteer.
 - The assignment is recorded in the system.
 - The volunteer receives a notification.
 
-### USE CASE 3: Update Case Status
+
+
+### USE CASE 3: View Assigned Case
 ### Use Case Name:
- Update case status
+View assigned case
 
-### Brief Description: 
-The volunteer updates the rescue case status during or after handling the case.
-
-### Actors: 
+### Brief Description:
+The volunteer views details of the rescue cases assigned to them.
+### Actors:
 Volunteer
 
 ### Preconditions:
 - The volunteer is logged in.
-- The case is assigned to the volunteer.
+- At least one case is assigned to the volunteer.
 
 ### Basic Flow:
-1. The volunteer accesses assigned cases.
-2. The system displays the case details.
-3. The volunteer selects "Update Status."
-4. The volunteer selects a status (In Progress / Completed / Cancelled).
-5. The volunteer optionally adds notes or photos.
-6. The system saves the update.
-7. The system notifies the coordinator.
-8. The use case ends successfully.
-
-### Alternate Flow:
-- A1 – Volunteer Cancels Update
-Triggered if the volunteer decides not to proceed with the status update.
-1. The volunteer selects "Cancel."
-2. The system discards any unsaved changes and returns to the case details view.
-3. The use case ends.
+1. The volunteer navigates to "My Cases."
+2. The system displays a list of assigned cases.
+3. The volunteer selects a case.
+4. The system displays full case details (location, requester info, notes, status).
+5. The use case ends successfully.
 
 ### Exception Flows:
-- E1 – Save Failure
-Triggered when the system cannot save the status update.
-1. The system displays the message: "An error occurred while saving the status update. Please try again."
-2. The use case ends.
-Post Conditions:
-- The case status is updated in the system.
-- The coordinator is informed.
+**E1 – No Assigned Cases**
+- The system displays:"You have no assigned cases at the moment."
+- The use case ends.
+** E2 – Data Load Failure**
+- The system displays:"Unable to load case details. Please try again later."
+- The use case ends.
 
-### USE CASE 4: Track Case Progress
-###Use Case Name:
- Track Case Progress
+### Post Conditions:
+• The volunteer views the case details.
+
+
+
+### USE CASE 4: Manage Cases
+### Use Case Name:
+Manage cases
+
 ### Brief Description:
- The coordinator monitors the progress of all active rescue cases.
+The coordinator or admin manages all rescue cases, including viewing, filtering, and updating administrative information.
 
-### Actors: 
+### Actors:
+Admin
+
+### Preconditions:
+- The user is logged in with coordinator/admin privileges.
+- Cases exist in the system.
+### Basic Flow:
+1. The coordinator accesses the case management dashboard.
+2. The system displays all cases (active, pending, completed).
+3. The coordinator filters or searches cases.
+4. The coordinator views case details.
+5. The coordinator performs management actions (e.g., reassign, archive, update notes).
+6. The system saves the changes.
+7. The use case ends successfully.
+
+### Exception Flows:
+**E1 – Data Load Failure**
+- The system displays:"Unable to load case data. Please try again later."
+- The use case ends.
+
+**E2 – Save Failure**
+- The system displays:"An error occurred while saving changes. Please retry."
+- The use case ends
+
+### Post Conditions:
+• Case information is updated.
+• Changes are stored in the system.
+
+
+
+### USE CASE 5: View Case History
+### Use Case Name:
+View case history
+
+### Brief Description:
+The coordinator or admin views the full history of a rescue case, including updates, volunteer assignments, and status changes.
+
+### Actors:
 Coordinator
 
 ### Preconditions:
-- The coordinator is logged in.
-- Rescue cases exist in the system.
+- The user is logged in with coordinator/admin privileges.
+- The selected case exists in the system.
 
 ### Basic Flow:
-1. The coordinator accesses the dashboard.
-2. The system displays all active cases.
-3. The coordinator views case status and assigned volunteer.
-4. The coordinator filters cases by status or location.
+1. The coordinator selects a case from the case management dashboard.
+2. The system displays the case details.
+3. The coordinator selects "View History."
+4. The system displays a chronological list of all updates, assignments, and status changes.
 5. The use case ends successfully.
 
-### Alternate Flow:
-- A1 – No Active Cases
-Triggered when there are no active cases in the system at the time of access.
-1. The system displays the message: "No active cases found."
-2. The use case ends.
-
 ### Exception Flows:
-- E1 – Data Load Failure
-Triggered when the system fails to retrieve case data from the database.
-1. The system displays the message: "Unable to load case data. Please refresh the page or try again later."
-2. The use case ends.
-Post Conditions:
-- The coordinator has an updated overview of case progress.
+**E1 – No History Available**
+- The system displays: "No history is available for this case."
+- The use case ends.
 
-### USE CASE 5: Send Notification
-### Use Case Name: 
-Send Notification
-
-### Brief Description:
-The system sends automatic notifications when a case is assigned or updated. This use case is triggered by "Assign Volunteer to Case" and "Update Case Status."
-
-### Actors: 
-System
-
-### Preconditions:
-- A case assignment or status update event occurs.
-- The user has valid contact information.
-
-### Basic Flow:
-1. A triggering event occurs (assignment or status update).
-2. The system generates a notification message.
-3. The system sends the notification via email or app.
-4. The system logs the notification.
-5. The use case ends successfully.
-
-### Alternate Flow:
-- A1 – Notifications Disabled
-Triggered when the user has disabled notifications in their settings.
-1. The system skips sending the notification.
-2. The system logs the event without sending.
-3. The use case ends.
-
-### Exception Flows:
-- E1 – Notification Sending Failure
-Triggered when the system cannot deliver the notification.
-1. The system logs the failure with a timestamp and reason.
-2. The system displays the internal log message: "Notification delivery failed for [User]. Retrying according to retry policy."
-3. The system may retry according to policy.
-4. The use case ends.
+**E2 – Data Retrieval Failure**
+- The system displays: "Unable to load case history. Please try again later."
+- The use case ends.
 
 ### Post Conditions:
-- The relevant user is notified (if enabled).
-- Notification activity is recorded in the system.
+• The coordinator views the full history of the case.
+
+
 
