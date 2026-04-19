@@ -200,4 +200,6 @@ Here is the UML:
 <img width="1785" height="1818" alt="image" src="https://github.com/user-attachments/assets/3a66d6ec-6619-4110-a704-6d4b6e87c89c" />
 
 
+[use case- diagram (1).pdf](https://github.com/user-attachments/files/26868372/use.case-.diagram.1.pdf)
+<img width="1438" height="1311" alt="image" src="https://github.com/user-attachments/assets/60456d46-41e5-4eac-a079-2f77ed69e5ff" />
 
