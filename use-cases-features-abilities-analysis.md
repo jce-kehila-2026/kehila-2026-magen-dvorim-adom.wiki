@@ -460,3 +460,55 @@ System logs action in CaseHistory
 <!--EndFragment-->
 </body>
 </html>
+
+## Requester
+
+### Submit Case Request
+- Enter requester information (full name, phone number, exact location)
+- Enter case details (description, urgency, category)
+- Attach additional information if needed (images, notes)
+- Receive confirmation after submitting the request (case ID, success message)
+
+### Track Case Status
+- View current status (unassigned, in progress, completed, cancelled)
+- View assigned volunteer details (name, contact – optional)
+- Receive updates and notifications about case progress
+
+### Submit Feedback
+- Rate the service (1–5)
+- Add comments about the experience
+- Feedback is stored and used for statistics and system improvement
+
+### Receive Reminders & Notifications
+- Reminders to submit feedback if not submitted
+- Notifications about case updates and status changes
+
+
+## Volunteer
+
+### View Assigned Case
+- Receive notification when assigned to a case
+- View case details (description, location, priority, requester info)
+
+### Update Case Status
+- Mark case as in progress
+- Mark case as completed or failed
+- Add notes during or after handling the case
+
+### Submit Case Results
+- Describe actions taken
+- Add outcome details (successful / failed / partial)
+- Include additional notes or observations
+
+### Receive Notifications
+- Assignment notifications
+- Reminders to update or complete the case
+- Updates from coordinator
+
+### View Case History
+- View previous cases handled
+- Review performance and past activity
+
+### Manage Availability
+- Set availability status (available/unavailable)
+- Update working hours or preferences
