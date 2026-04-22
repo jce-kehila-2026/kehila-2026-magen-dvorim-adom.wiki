@@ -461,7 +461,7 @@ System logs action in CaseHistory
 </body>
 </html>
 
-## Requester
+##  Requester
 
 ### Submit Case Request
 - Enter requester information (full name, phone number, exact location)
@@ -491,8 +491,8 @@ System logs action in CaseHistory
 - View case details (description, location, priority, requester info)
 
 ### Update Case Status
-- Mark case as in progress
-- Mark case as completed or failed
+- Mark the case as in progress
+- Mark the case as completed or failed
 - Add notes during or after handling the case
 
 ### Submit Case Results
@@ -512,3 +512,76 @@ System logs action in CaseHistory
 ### Manage Availability
 - Set availability status (available/unavailable)
 - Update working hours or preferences
+
+## Data Flow – Requester
+
+Submit Case Request:
+Requester enters data
+System validates input
+System creates case in Cases table
+System assigns case_id
+System logs action in CaseHistory
+The system sends confirmation
+
+Track Case Status:
+Requester requests status
+System fetches data from the Cases table
+System returns status and assigns volunteer info
+
+Submit Feedback:
+Requester submits rating
+The system stores feedback in the Feedback table
+System links it to case_id
+
+
+## Data Flow – Volunteer
+
+View Assigned Case:
+Volunteer logs in
+System retrieves assigned cases from the Cases table
+System displays case details
+
+Update Case Status:
+Volunteer updates status
+System updates the Cases table
+System logs action in CaseHistory
+
+Submit Case Results:
+Volunteer submits results
+System updates the case outcome
+System stores notes in CaseHistory
+
+## Use Case Data – Requester
+
+Submit Case:
+- requester_name
+- phone_number
+- location
+- description
+- urgency
+- category
+- attachments
+
+Feedback:
+- rating
+- comment
+- case_id
+
+
+## Use Case Data – Volunteer
+
+Update Status:
+- case_id
+- new_status
+- notes
+
+Submit Results:
+- case_id
+- result (success / failed / partial)
+- description
+- additional_notes
+
+Availability:
+- volunteer_id
+- status
+- working_hours
