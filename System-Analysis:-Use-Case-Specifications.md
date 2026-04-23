@@ -1,4 +1,124 @@
-## Admin
+
+## **Requester**
+
+### Submit Case Request
+
+- Enter requester details:
+Full name
+Phone number
+Exact location
+
+
+- Enter case details:
+Description
+Urgency
+Category
+
+
+- Attach additional information (images / notes)
+- Receive confirmation including case ID
+
+
+### Track Case Status
+
+- Receive system notifications on status changes
+
+
+### Submit Feedback
+
+- Administrative treatment rating (1–4)
+- Evacuation/treatment ranking (1–4)
+- Submit written feedback
+
+
+### Receive Notifications
+
+- reminder to fill case form (possibility)
+- Reminder to submit feedback
+- Notifications about case progress or resolution
+
+
+
+## **Admin / Coordinator / Volunteer**
+### Log In
+(still not sure)
+- Log in using ID number + one‑time verification code sent via phone
+- Log in using email + password
+
+> System validates credentials and role before access is granted
+
+
+## **Volunteer**
+
+### View Assigned Cases
+
+- Receive notification when assigned to a case
+- View case details:
+Description
+Location
+Priority
+Requester information
+
+
+### Update Case Status
+- Mark case as “in progress”
+- Mark case as completed or failed
+Describe actions taken
+Submit outcome (successful / failed / partial)
+Add additional notes or observations
+
+
+### Manage Availability
+
+- Set availability status (available / unavailable)
+- Update working hours or preferences
+- location-based availability
+
+
+### View Case History
+
+- View history of previously handled cases
+
+
+
+## **Coordinator**
+
+### Manage and Monitor Cases
+- View all assigned and unassigned active cases
+- Filter cases by status, priority, location, and category, and any other attributes
+- View case location on map (active cases only)
+- View full case history and progress timeline
+
+
+### Assign and Recommend Volunteers
+
+- Assign a volunteer to a case manually
+- Request system recommendations for suitable volunteers based on:
+Distance
+Availability
+Experience
+Skills
+Equipment
+Success rate
+- Modify or change volunteer assignments when required
+
+
+### Monitor Case Progress
+
+- Track case progress from creation until completion
+- Update or approve case status changes
+- Review volunteer progress updates and notes
+
+
+### Send Notifications
+
+- Send assignment notifications to volunteers
+- Send case updates or reminders
+[ escalation or emergency notification handling]
+
+
+
+## **Admin**
 
 ### Manage Volunteers
 
@@ -77,116 +197,3 @@ Admin sets reminder frequency (daily / weekly / monthly / quarterly)
 System sends reminders when backup has not been performed
 
 
-## Admin / Coordinator / Volunteer
-### Log In
-(still not sure)
-- Log in using ID number + one‑time verification code sent via phone
-- Log in using email + password
-
-> System validates credentials and role before access is granted
-
-
-## Coordinator
-### Manage and Monitor Cases
-- View all assigned and unassigned active cases
-- Filter cases by status, priority, location, and category, and any other attributes
-- View case location on map (active cases only)
-- View full case history and progress timeline
-
-
-### Assign and Recommend Volunteers
-
-- Assign a volunteer to a case manually
-- Request system recommendations for suitable volunteers based on:
-Distance
-Availability
-Experience
-Skills
-Equipment
-Success rate
-- Modify or change volunteer assignments when required
-
-
-### Monitor Case Progress
-
-- Track case progress from creation until completion
-- Update or approve case status changes
-- Review volunteer progress updates and notes
-
-
-### Send Notifications
-
-- Send assignment notifications to volunteers
-- Send case updates or reminders
-[PLACEHOLDER: escalation or emergency notification handling]
-
-
-## Volunteer
-
-### View Assigned Cases
-
-- Receive notification when assigned to a case
-- View case details:
-Description
-Location
-Priority
-Requester information
-
-
-### Update Case Status
-- Mark case as “in progress”
-- Mark case as completed or failed
-Describe actions taken
-Submit outcome (successful / failed / partial)
-Add additional notes or observations
-
-
-### Manage Availability
-
-- Set availability status (available / unavailable)
-- Update working hours or preferences
-- location-based availability
-
-
-### View Case History
-
-- View history of previously handled cases
-
-
-## Requester
-
-### Submit Case Request
-
-- Enter requester details:
-Full name
-Phone number
-Exact location
-
-
-- Enter case details:
-Description
-Urgency
-Category
-
-
-- Attach additional information (images / notes)
-- Receive confirmation including case ID
-
-
-### Track Case Status
-
-- Receive system notifications on status changes
-
-
-### Submit Feedback
-
-- Administrative treatment rating (1–4)
-- Evacuation/treatment ranking (1–4)
-- Submit written feedback
-
-
-### Receive Notifications
-
-- reminder to fill case form (possibility)
-- Reminder to submit feedback
-- Notifications about case progress or resolution
