@@ -41,18 +41,17 @@ Category
 
 ## **Admin / Coordinator / Volunteer**
 ### Log In
-(still not sure)
-- Log in using ID number + one‑time verification code sent via phone
 - Log in using email + password
+- forget password
 
 > System validates credentials and role before access is granted
 
 
 ## **Volunteer**
 
-### View Assigned Cases
+### View Assigned Case
 
-- Receive notification when assigned to a case
+- Receive notification when assigned to a case (can only be assigned to 1 case at a time, only 1 active case possible)
 - View case details:
 Description
 Location
@@ -78,6 +77,7 @@ Add additional notes or observations
 ### View Case History
 
 - View history of previously handled cases
+- including feedback if any was given
 
 
 
@@ -88,6 +88,7 @@ Add additional notes or observations
 - Filter cases by status, priority, location, and category, and any other attributes
 - View case location on map (active cases only)
 - View full case history and progress timeline
+- view feedback for each case handled 
 
 
 ### Assign and Recommend Volunteers
@@ -100,7 +101,9 @@ Experience
 Skills
 Equipment
 Success rate
+**and option to add other criteria and change each criteria value**
 - Modify or change volunteer assignments when required
+- assign additional volunteers to a case
 
 
 ### Monitor Case Progress
@@ -108,6 +111,7 @@ Success rate
 - Track case progress from creation until completion
 - Update or approve case status changes
 - Review volunteer progress updates and notes
+- reopen case
 
 
 ### Send Notifications
@@ -154,6 +158,7 @@ If assigned → mark as cancelled
 - View full case history
 - Filter cases based on status, priority, category, or other attributes
 - Search for a case
+- reopen case
 
 
 ### View Statistics
