@@ -1,6 +1,6 @@
 
 ## **Requester**
-
+(not a system user - does not log in)
 ### Submit Case Request
 
 - Enter requester details:
@@ -13,6 +13,7 @@ Exact location
 Description
 Urgency
 Category
+
 
 
 - Attach additional information (images / notes)
@@ -64,6 +65,10 @@ Requester information
 - Mark case as completed or failed
 Describe actions taken
 Submit outcome (successful / failed / partial)
+פונה על ידי מתנדב
+פונה לחוות החופש
+נשאר במקום
+ללא טיפול
 Add additional notes or observations
 
 
@@ -104,6 +109,7 @@ Success rate
 **and option to add other criteria and change each criteria value**
 - Modify or change volunteer assignments when required
 - assign additional volunteers to a case
+- Case complexity (פשוט / מורכב / מורכב מאוד)
 
 
 ### Monitor Case Progress
@@ -121,6 +127,24 @@ Success rate
 [ escalation or emergency notification handling]
 
 
+###Requester Form Dispatch Rules
+- *Proposed structure*:
+1) Coordinator enters requester phone number
+2) System sends a requester form link (SMS)
+3) Case status becomes: sent form
+4) The system records:
+sending coordinator
+phone number
+timestamp
+
+- 8Restrictions*
+1) Only one active form per requester phone number
+2) If another coordinator attempts to send:
+a) System blocks action && b) Displays: “Form already sent”
+3) Requester has 30 days to complete the form
+***** If requester has an open/incomplete case:
+a) Cannot start a new case and:
+b) Coordinators cannot resend a form
 
 ## **Admin**
 
