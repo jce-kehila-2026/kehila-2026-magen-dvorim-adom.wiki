@@ -17,7 +17,7 @@
 
 ## Non-Functional Requirements
 
-1. The system shall respond to user actions within 3 seconds under normal operating conditions.
+1. The system shall respond to user actions within 5 seconds under normal operating conditions.
 
 2. The system shall support at least 30 concurrent users without noticeable performance degradation.
 
@@ -28,3 +28,10 @@
 5. The system shall log important system actions such as request creation, assignment, and status updates.
 
 6. The system interface shall be responsive and usable on both desktop and mobile devices.
+
+7. Security: Role-based access control, authenticated operations
+8. Availability: System accessible 24/7
+9. Scalability: Support growth in cases and volunteers
+10. Usability: Simple, mobile-friendly UI for non-technical users
+11. Reliability: Case data must not be lost
+Performance: Fast case submission and updates
