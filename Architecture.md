@@ -10,8 +10,13 @@ high‑level architecture of the system using a classic four‑layer layered arc
 
 
 **Frontend**: React + JavaScript
+
 **Backend Services**: Firebase
+
 **Authentication**: Firebase Auth
+
 **Database**: Firestore (NoSQL)
+
 **Notifications**: Firebase Cloud Messaging / Email / SMS (conceptual)
+
 **Hosting**: Firebase Hosting 
