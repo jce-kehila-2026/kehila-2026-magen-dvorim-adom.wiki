@@ -32,6 +32,7 @@
 > optional: Waze / Google Maps / other URL
 - **urgency**                 VARCHAR
 > values: 'low', 'medium', 'high'
+- **first_seen**               varchar
 - **status**                   VARCHAR NOT NULL
 > values: 'open', 'in_progress', 'closed'
 - **result**                   VARCHAR
