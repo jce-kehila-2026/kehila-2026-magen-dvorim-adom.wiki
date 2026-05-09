@@ -2,11 +2,11 @@
 
 - **user_id** PK           INT
 - **full_name**            VARCHAR NOT NULL
-- **email **               VARCHAR NOT NULL
-- **password **            VARCHAR NOT NULL
+- **email**               VARCHAR NOT NULL
+- **password**            VARCHAR NOT NULL
 - **phone**                VARCHAR
 - **occupation**           VARCHAR
-- **city  **               VARCHAR
+- **city**               VARCHAR
 - **role**                 VARCHAR NOT NULL 
 > values: 'admin', 'coordinator', 'volunteer' (CONSTANTS, not FK)
 - **experience_level**     VARCHAR
