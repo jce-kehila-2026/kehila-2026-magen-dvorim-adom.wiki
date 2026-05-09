@@ -1,4 +1,4 @@
-**## User**
+## **User**
 
 - **user_id** PK           INT
 - **full_name**            VARCHAR NOT NULL
@@ -15,7 +15,7 @@
 - **is_available**         BOOLEAN
 - **created_at**           DATETIME
 
-**## Case**
+## **Case**
 
 - **case_id** PK               INT
 
@@ -43,7 +43,7 @@
 - **closed_at**                DATETIME
 
 
-**## Assignment**
+## **Assignment**
 
 - **assignment_id** PK         INT
 - **case_id** FK               INT → Case(case_id)
@@ -56,7 +56,7 @@
 
 
 
-**## IntakeForm**
+## **IntakeForm**
 
 - **intake_form_id** PK        INT
 - **requester_phone**          VARCHAR NOT NULL
@@ -69,7 +69,7 @@
 - **submitted_at**             DATETIME
 
 
-**## Feedback**
+## **Feedback**
 
 - **feedback_id** PK           INT
 - **case_id** FK               INT → Case(case_id)
@@ -78,7 +78,7 @@
 - **comments**                 TEXT
 - **submitted_at**               DATETIME
 
-**## BackupLog**
+## **BackupLog**
 
 - **backup_log_id** PK         INT
 - **backup_type**              VARCHAR
