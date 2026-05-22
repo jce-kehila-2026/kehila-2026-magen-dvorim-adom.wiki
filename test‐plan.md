@@ -2,6 +2,8 @@
 
 Note: Actual results are filled based on unit and integration testing performed during development
 
+top tests are ones that have been actually done, bottom ones without actual result are to be done / future tests
+
 | Test ID | Test description | Pre-Condition | Test Steps | Test Data | Expected Results | Actual Results | Pass / Fail |
 |--------|----------------|---------------|------------|-----------|-----------------|----------------|-------------|
 | TC1 | Create case successfully | Valid intake form exists | Open form → Fill required fields → Submit | Valid requester + location data | Case is created and saved in DB | Case successfully created and stored in Firestore | Pass |
@@ -22,4 +24,10 @@ Note: Actual results are filled based on unit and integration testing performed 
 | TC16 | Intake form already submitted | Intake marked submitted | Try to reuse form | Same form | System blocks reuse | Reuse attempt correctly blocked | Pass |
 | TC17 | Coordinator not found | Invalid coordinator phone | Try to create case | Non-existent coordinator | System shows error | "Coordinator not found" error shown | Pass |
 | TC18 | Exact expiration boundary | Form expires now | Submit at expiration time | expires_at = now | Treated as expired | System treats form as expired at boundary | Pass |
-
+| TC19 | Volunteer assignment (single active case) | Volunteer has active case | Assign another case to same volunteer | Volunteer already assigned | System blocks assignment |  |  |
+| TC20 | Volunteer recommendation system | Available volunteers exist | Request system recommendation | Different volunteers with different distances/skills | System returns best matching volunteer |  |  |
+| TC21 | Multi-volunteer assignment | Case exists | Assign multiple volunteers | 2+ volunteers | All assigned successfully, visible in case |  |  |
+| TC22 | Notification on case assignment | Volunteer exists | Assign case to volunteer | Valid assignment | Volunteer receives notification |  |  |
+| TC23 | Feedback submission after case | Case completed | Submit feedback form | Ratings + text | Feedback saved and linked to case |  |  |
+| TC24 | Prevent feedback before completion | Case not completed | Submit feedback | Valid rating | System blocks submission |  |  |
+| TC25 | Backup system execution | Admin logged in | Trigger manual backup | Full backup | Backup created and stored securely |  |  |
