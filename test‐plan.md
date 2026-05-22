@@ -1,5 +1,7 @@
 ## Test Cases
 
+Note: Actual results are filled based on unit and integration testing performed during development
+
 | Test ID | Test description | Pre-Condition | Test Steps | Test Data | Expected Results | Actual Results | Pass / Fail |
 |--------|----------------|---------------|------------|-----------|-----------------|----------------|-------------|
 | TC1 | Create case successfully | Valid intake form exists | Open form → Fill required fields → Submit | Valid requester + location data | Case is created and saved in DB | Case successfully created and stored in Firestore | Pass |
