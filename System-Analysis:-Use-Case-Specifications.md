@@ -20,9 +20,6 @@ Category
 - Receive confirmation including case ID
 
 
-### Track Case Status
-
-- Receive system notifications on status changes
 
 
 ### Submit Feedback
@@ -31,12 +28,6 @@ Category
 - Evacuation/treatment ranking (1–4)
 - Submit written feedback
 
-
-### Receive Notifications
-
-- reminder to fill case form (possibility)
-- Reminder to submit feedback
-- Notifications about case progress or resolution
 
 
 
