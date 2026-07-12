@@ -17,7 +17,6 @@ Category
 
 
 - Attach additional information (images / notes)
-- Receive confirmation including case ID
 
 
 
@@ -52,8 +51,9 @@ Requester information
 
 
 ### Update Case Status
-- Mark case as “in progress”
-- Mark case as completed or failed
+- Mark case as “assigned”
+-change assignment
+- reopen case
 Describe actions taken
 Submit outcome (successful / failed / partial)
 פונה על ידי מתנדב
@@ -66,7 +66,6 @@ Add additional notes or observations
 ### Manage Availability
 
 - Set availability status (available / unavailable)
-- Update working hours or preferences
 - location-based availability
 
 
@@ -99,24 +98,21 @@ Equipment
 Success rate
 **and option to add other criteria and change each criteria value**
 - Modify or change volunteer assignments when required
-- assign additional volunteers to a case
 - Case complexity (פשוט / מורכב / מורכב מאוד)
 
 
 ### Monitor Case Progress
 
 - Track case progress from creation until completion
-- Update or approve case status changes
-- Review volunteer progress updates and notes
+- Update case status changes
+- view volunteer updates and notes
 - reopen case
 
 
 ### Send Notifications
-
 - Send assignment notifications to volunteers
 - Send case updates or reminders
-[ escalation or emergency notification handling]
-
+[escalation or emergency notification handling]
 
 ###Requester Form Dispatch Rules
 - *Proposed structure*:
@@ -128,7 +124,7 @@ sending coordinator
 phone number
 timestamp
 
-- 8Restrictions*
+- *Restrictions*
 1) Only one active form per requester phone number
 2) If another coordinator attempts to send:
 a) System blocks action && b) Displays: “Form already sent”
